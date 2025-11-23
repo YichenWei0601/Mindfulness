@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mindful Bloom</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="stage">
+        <section class="flower-container" tabindex="0" role="button" aria-label="展开色彩选择" aria-expanded="false">
+            <canvas id="flowerCanvas" width="600" height="600"></canvas>
+        </section>
+        <section class="bulb-container" aria-label="正念灯泡，点击返回花朵" aria-hidden="true" tabindex="0" role="button">
+            <div class="bulb-halo" aria-hidden="true"></div>
+            <canvas id="bulbCanvas" width="600" height="600"></canvas>
+        </section>
+        <aside class="palette">
+            <p class="palette-title">色彩</p>
+            <div class="palette-options">
+                <button class="palette-swatch active" data-colors="#f2ab88,#f6c39a,#ffe0c9" data-center="#fde5d4"
+                    aria-label="暖杏">
+                    <span class="swatch" style="background: linear-gradient(135deg,#f2ab88,#ffe0c9);"></span>
+                    <span class="label">暖杏</span>
+                </button>
+                <button class="palette-swatch" data-colors="#cfe6e0,#dff3ee,#f4fbfb" data-center="#e8f8f4"
+                    aria-label="晨雾">
+                    <span class="swatch" style="background: linear-gradient(135deg,#cfe6e0,#f4fbfb);"></span>
+                    <span class="label">晨雾</span>
+                </button>
+                <button class="palette-swatch" data-colors="#cddbc4,#e3efd8,#f5f9ed" data-center="#eaf2df"
+                    aria-label="青苔">
+                    <span class="swatch" style="background: linear-gradient(135deg,#cddbc4,#f5f9ed);"></span>
+                    <span class="label">青苔</span>
+                </button>
+                <button class="palette-swatch" data-colors="#f2cdd1,#f7e1e5,#fdf1f3" data-center="#fbe4e7"
+                    aria-label="柔粉">
+                    <span class="swatch" style="background: linear-gradient(135deg,#f2cdd1,#fdf1f3);"></span>
+                    <span class="label">柔粉</span>
+                </button>
+            </div>
+        </aside>
+        <!-- Bulb shape menu (visible only during bulb scene) -->
+        <aside class="bulb-menu" aria-hidden="true">
+            <p class="palette-title">形状</p>
+            <div class="bulb-menu-options">
+                <button class="shape-option active" data-shape="classic" aria-label="经典灯泡">
+                    <span class="preview preview-classic" aria-hidden="true"></span>
+                    <span class="label">经典</span>
+                </button>
+                <button class="shape-option" data-shape="elongated" aria-label="长条灯泡">
+                    <span class="preview preview-elongated" aria-hidden="true"></span>
+                    <span class="label">长条</span>
+                </button>
+            </div>
+        </aside>
+    </main>
+    <button class="edge-hint" type="button" aria-label="切换到灯泡模式">
+        <span aria-hidden="true">&gt;</span>
+    </button>
+    <button class="edge-hint-left" type="button" aria-label="返回花朵">
+        <span aria-hidden="true">‹</span>
+    </button>
+    <script src="app.js"></script>
+</body>
+</html>
